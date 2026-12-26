@@ -3,9 +3,97 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-UA8XsC0X4g8VjNYTtZn+M7paERIsAnlQPmV8SDd6o/8='; img-src https://cdn.jsdelivr.net; base-uri 'none'; form-action 'none'">
 <title>Homelab</title>
+<style>
+.groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1rem;
+  align-items: start;
+}
+summary { cursor: pointer; }
+summary, .groups a { min-height: 24px; min-width: 24px; line-height: 1.5; }
+.groups a { display: inline-block; }
+.groups ul { list-style: none; padding-inline-start: 1.25rem; }
+.groups img {
+  width: 1.15em;
+  height: 1.15em;
+  vertical-align: -.2em;
+  margin-inline-end: .35em;
+  object-fit: contain;
+}
+</style>
 <main>
 <h1>Homelab</h1>
+<div class="groups">
+<details open><summary>Home</summary>
+<ul>
+<li><a href="https://esphome.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/esphome.svg">esphome</a></li>
+<li><a href="https://frigate.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/frigate.svg">frigate</a></li>
+<li><a href="https://homeassistant.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/home-assistant.svg">home-assistant</a></li>
+</ul>
+</details>
+<details open><summary>Media</summary>
+<ul>
+<li><a href="https://audiobookshelf.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/audiobookshelf.svg">audiobookshelf</a></li>
+<li><a href="https://bazarr.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/bazarr.svg">bazarr</a></li>
+<li><a href="https://calibre-web.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/calibre-web.svg">calibre-web</a></li>
+<li><a href="https://jellyfin.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/jellyfin.svg">jellyfin</a></li>
+<li><a href="https://metube.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/metube.svg">metube</a></li>
+<li><a href="https://music-tag.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/musicbrainz-picard.svg">music-tag</a></li>
+<li><a href="https://navidrome.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/navidrome.svg">navidrome</a></li>
+<li><a href="https://openlist.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/openlist.svg">openlist</a></li>
+<li><a href="https://prowlarr.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/prowlarr.svg">prowlarr</a></li>
+<li><a href="https://qbittorrent.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/qbittorrent.svg">qbittorrent</a></li>
+<li><a href="https://radarr.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/radarr.svg">radarr</a></li>
+<li><a href="https://sonarr.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/sonarr.svg">sonarr</a></li>
+</ul>
+</details>
+<details open><summary>Observability</summary>
+<ul>
+<li><a href="https://alertmanager.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/alertmanager.svg">alertmanager</a></li>
+<li><a href="https://grafana.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/grafana.svg">grafana</a></li>
+<li><a href="https://prometheus.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/prometheus.svg">prometheus</a></li>
+</ul>
+</details>
+<details open><summary>Personal</summary>
+<ul>
+<li><a href="https://filebrowser.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/filebrowser.svg">filebrowser</a></li>
+<li><a href="https://forgejo.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/forgejo.svg">forgejo</a></li>
+<li><a href="https://immich.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/immich.svg">immich</a></li>
+<li><a href="https://miniflux.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/miniflux.svg">miniflux</a></li>
+<li><a href="https://rsshub.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/webp/rsshub.webp">rsshub</a></li>
+<li><a href="https://syncthing.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/syncthing.svg">syncthing</a></li>
+<li><a href="https://vault.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/vaultwarden.svg">vaultwarden</a></li>
+</ul>
+</details>
+<details open><summary>Platform</summary>
+<ul>
+<li><a href="https://authelia.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/authelia.svg">authelia</a></li>
+<li><a href="https://backrest.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/backrest.svg">backrest</a></li>
+<li><a href="https://nuc6.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/cockpit.svg">cockpit-nuc6</a></li>
+<li><a href="https://hermes.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/hermes.svg">hermes</a></li>
+<li><a href="https://ma5671a.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/openwrt.svg">ma5671a</a></li>
+<li><a href="https://pve.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/proxmox.svg">pve</a></li>
+<li><a href="https://sing-box.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/sing-box.svg">sing-box</a></li>
+<li><a href="https://truenas.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/truenas-core.svg">truenas</a></li>
+<li><a href="https://routeros.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/mikrotik.svg">webfig</a></li>
+</ul>
+</details>
+<details open><summary>Tools</summary>
+<ul>
+<li><a href="https://homelab.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/dashboard.svg">homelab-dashboard</a></li>
+<li><a href="https://meshcommander.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/selfhst/icons@26838a2680bca61c90ee274ec399115c1bb33edb/png/meshcentral.png">meshcommander</a></li>
+<li><a href="https://one-kvm.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/pikvm.svg">one-kvm</a></li>
+<li><a href="https://speed.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/openspeedtest.svg">openspeedtest</a></li>
+<li><a href="https://qd.bh.zouzonghua.cn/"><img alt="" width="18" height="18" referrerpolicy="no-referrer" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/qd-today.svg">qdtoday</a></li>
+</ul>
+</details>
+</div>
 </main>
+<footer>
+<hr>
+<small>Generated from GitOps · main · <code title="14959051c37d1e4e904887b9b27c0e46ff099c2f">1495905</code> · 2026-12-26 18:05 UTC+8 · 6 groups · 39 links</small>
+</footer>
 </html>
